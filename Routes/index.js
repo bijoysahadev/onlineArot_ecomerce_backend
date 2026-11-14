@@ -1,8 +1,8 @@
 const express=require("express")
 const router =express.Router()
-const Authentication =require('./api/index')
+const allAuth =require('./api/index')
 
-router.use(`${process.env.API_URL}`,Authentication)
+router.use(`${process.env.API_URL}`,allAuth)
 
 
 

@@ -5,9 +5,12 @@ const regestration=require("./Auth/regestration")
 const login =require("./Auth/login")
 const forgetpassword =require("../api/Auth/ForgetPassword")
 const changePassword=require("../api/Auth/ChangePassword")
+const createCategory =require("./Products/createCategory")
 router.use("/authentication",regestration)
 router.use("/authentication",login)
 router.use("/authentication",Otp)
 router.use("/authentication",forgetpassword)
 router.use("/authentication",changePassword)
+
+router.use("/product",createCategory)
 module.exports=router
