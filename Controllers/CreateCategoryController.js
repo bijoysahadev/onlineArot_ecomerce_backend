@@ -1,8 +1,8 @@
 const categorySchema = require("../Models/categorySchema");
 
 const createCategoryController= async (req,res)=>{
-let {categoryname}=req.body
-console.log(categoryname);
+let {categoryname,categoryownerid}=req.body
+// console.log(categoryname);
   let existingCategory = await categorySchema.find({categoryname:categoryname})
   console.log(existingCategory);
   if(existingCategory.length>0){
@@ -12,7 +12,8 @@ console.log(categoryname);
 
 
   let category = new categorySchema({
-    categoryname:categoryname
+    categoryname:categoryname,
+     categoryownerid:categoryownerid
   
   })
 category.save()

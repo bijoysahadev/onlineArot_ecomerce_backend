@@ -8,7 +8,7 @@ categoryname :{
 
 
 },
-categoryid : {
+categoryownerid : {
     type:mongoose.Schema.Types.ObjectId,
     ref:"userlist"
 }

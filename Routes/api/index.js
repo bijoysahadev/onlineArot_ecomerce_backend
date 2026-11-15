@@ -6,6 +6,7 @@ const login =require("./Auth/login")
 const forgetpassword =require("../api/Auth/ForgetPassword")
 const changePassword=require("../api/Auth/ChangePassword")
 const createCategory =require("./Products/createCategory")
+const viewCategory = require('./Products/viewCateogory')
 router.use("/authentication",regestration)
 router.use("/authentication",login)
 router.use("/authentication",Otp)
@@ -13,4 +14,5 @@ router.use("/authentication",forgetpassword)
 router.use("/authentication",changePassword)
 
 router.use("/product",createCategory)
+router.use("/product",viewCategory)
 module.exports=router
