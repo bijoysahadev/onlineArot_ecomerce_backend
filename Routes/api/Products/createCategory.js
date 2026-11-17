@@ -9,5 +9,5 @@ const createCategoryController = require("../../../Controllers/CreateCategoryCon
 
 
 
-router.get("/createcategory",createCategoryController)
+router.post("/createcategory",createCategoryController)
 module.exports=router
