@@ -10,7 +10,7 @@ categoryname :{
 },
 categoryownerid : {
     type:mongoose.Schema.Types.ObjectId,
-    ref:"UserList"
+    ref:"Category"
 }
 })
 module.exports=mongoose.model("Category",categorySchema)
