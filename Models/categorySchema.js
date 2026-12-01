@@ -3,14 +3,14 @@ const {Schema}=mongoose
 const categorySchema = new Schema ({
 categoryname :{
     type:String,
-    require:true,
-    uniqure:true,
+    required:true,
+    unique:true,
 
 
 },
 categoryownerid : {
     type:mongoose.Schema.Types.ObjectId,
-    ref:"Category"
+    ref:"UserList"
 }
 })
 module.exports=mongoose.model("Category",categorySchema)
